@@ -1,8 +1,11 @@
 {
+  "name": "inoya-youtube-worker",
+  "version": "1.0.0",
+  "type": "commonjs",
   "scripts": {
     "dev": "tsx src/index.ts",
-    "start": "node dist/index.js",
-    "build": "tsc"
+    "start": "tsx src/index.ts",
+    "build": "echo no-build"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.0",
@@ -15,13 +18,5 @@
     "@types/node": "^20.19.43",
     "tsx": "^4.22.4",
     "typescript": "^5.9.3"
-  },
-  "name": "inoya-youtube-worker",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  }
 }
